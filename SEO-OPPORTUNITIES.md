@@ -2,6 +2,18 @@
 
 This backlog records search intents that are weak or absent in the current site. It is based on the repository content audit and wider Manchester search results checked in July 2026, refreshed in October 2026 after the site-wide accuracy sweep. Search Console data should decide the final order when available.
 
+## Completed December 2026
+
+Five pages built from the Checkatrade postcode audit and the 28-day Search Console export to 3 November 2026:
+
+- `/ramsbottom/` - 101 Search Console impressions for Ramsbottom solar and battery terms, no existing page.
+- `/cheadle/` - 80 impressions for Cheadle solar terms, no existing page.
+- `/salford/` - 53 impressions for Salford terms, 8 Checkatrade jobs in Salford postcodes (6 in Salford-only districts), no existing page.
+- `/worsley/` - 55 impressions for Worsley solar and battery terms, no existing page.
+- `/rochdale/solar-and-battery-installations/` - 61 impressions across Rochdale solar and battery queries, existing hub only.
+
+Evidence and ranking: `research/postcode-coverage-gaps.md`. Salford evidence: `research/salford-coverage-evidence-and-plan.md`.
+
 ## Completed October 2026
 
 Accuracy sweep across every service, location and guide page (commits a94df64..adb2042 on the jscpd branch):
@@ -145,7 +157,7 @@ Recommended page: a case-study-led guide using the rooflight, flat-roof and diff
 
 ## Medium Priority
 
-- solar panels Salford and battery storage Salford: begin with a factual Salford hub once local evidence is available.
+- solar panels Salford and battery storage Salford: implemented December 2026 as `/salford/`. Town-level pages (Swinton, Eccles, Walkden) remain evidence-gated.
 - solar panels Moston and electrician Moston: one hub before service variants.
 - solar panels Didsbury and solar panel installer Chorlton: create only genuinely local pages, not generic South Manchester copies.
 - battery storage Manchester city centre and home battery for apartments: use a feasibility guide covering leasehold, freeholder, roof rights, parking and management-company constraints.
@@ -165,7 +177,7 @@ Date-sensitive claims that will need refreshing, and evidence gaps found during 
 - **EPC C for privately rented homes, 1 October 2030.** Confirmed in the January 2026 Warm Homes Plan response; four EICR pages cite it. Watch for implementing regulations.
 - **"OZEV-approved" installer status** is claimed on several EV pages but is not in the credentials list or verifiable from the repository. Confirm with Ashley that the OZEV installer authorisation is current before it is cited anywhere new; otherwise reword to the chargepoint models' approval.
 - **Pre-existing "we've installed" claims** on the Blackley, Middleton and Bury solar pages (and Bury commercial) assert completed local jobs without repository evidence. They predate the October sweep and were left alone; apply the same suitability-knowledge treatment as the Bolton and Stockport fixes when the pages are next edited.
-- **"Same day certificates"** appears on every EICR page and is a service commitment, not a verified fact. Confirm the turnaround is still true before it is used in paid copy.
+- **"Same day certificates"** confirmed by Ashley on 2 December 2026: the EICR report is issued the same day as the inspection. Recheck if the inspection or certificate process changes.
 
 ## Do Not Target Without Evidence
 

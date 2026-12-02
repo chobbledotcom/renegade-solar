@@ -8,7 +8,7 @@ permalink: /bramhall/
 tags: location
 faqs:
   - q: Do you cover areas near Bramhall as well?
-    a: Yes, including Stockport, Cheadle Hulme, Hazel Grove and Poynton. The housing runs from Victorian terraces and semis round the village to larger detached homes near Bramhall Park, so the right solar setup varies from one street to the next.
+    a: Yes, including Stockport, [Cheadle](/cheadle/), Cheadle Hulme, Hazel Grove and Poynton. The housing runs from Victorian terraces and semis round the village to larger detached homes near Bramhall Park, so the right solar setup varies from one street to the next.
   - q: Do conservation area rules in Bramhall mean no solar?
     a: Not automatically. Panel position and visibility matter on the streets within conservation areas, and it's better to know where you stand before you've picked a system. On most properties there's a layout that works, and the survey settles it early rather than after you've chosen equipment.
   - q: Our garden has mature trees. Will they ruin solar generation?
