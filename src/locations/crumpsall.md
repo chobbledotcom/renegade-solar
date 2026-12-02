@@ -14,7 +14,7 @@ faqs:
   - q: "What's involved with an EV charger installation in Crumpsall?"
     a: "Checking the supply and earthing comes before anything else, because a charger is a new circuit on your installation. After that it's a straightforward job on most properties here, and overnight charging on an off-peak tariff makes the car cheap to run."
   - q: "Apart from Crumpsall, where else do you work nearby?"
-    a: "Cheetham Hill, Blackley and Moston are all part of the North Manchester patch, along with our home base in Prestwich. If you sit on the edge of two of them, just ask."
+    a: "Cheetham Hill, Blackley and [Moston](/moston/) are all part of the North Manchester patch, along with our home base in Prestwich. If you sit on the edge of two of them, just ask."
 ---
 
 # Crumpsall

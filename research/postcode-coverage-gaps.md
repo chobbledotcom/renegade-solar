@@ -1,6 +1,6 @@
 # Postcode Coverage: Where The Work Is And Where The Pages Aren't
 
-Status: research note. Five pages were built from this analysis in December 2026: `/ramsbottom/`, `/cheadle/`, `/salford/`, `/worsley/` and `/rochdale/solar-and-battery-installations/`.
+Status: research note. Six pages were built from this analysis in December 2026: `/ramsbottom/`, `/cheadle/`, `/salford/`, `/worsley/`, `/moston/` and `/rochdale/solar-and-battery-installations/`.
 Date: 2 December 2026.
 
 ## Method

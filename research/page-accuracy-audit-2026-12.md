@@ -1,7 +1,7 @@
-# Accuracy Audit: Five New Location Pages
+# Accuracy Audit: New Location Pages
 
 Date: 2 December 2026.
-Scope: `/ramsbottom/`, `/cheadle/`, `/salford/`, `/worsley/` and `/rochdale/solar-and-battery-installations/`.
+Scope: `/ramsbottom/`, `/cheadle/`, `/salford/`, `/worsley/`, `/moston/` and `/rochdale/solar-and-battery-installations/`.
 
 ## Method
 
@@ -104,10 +104,27 @@ Those claims are now kept as published.
 2. **Property descriptions.** The roof and housing descriptions are qualitative local knowledge, not statistics. They were written as survey prompts, and the softened wording avoids claiming a precise housing mix.
 3. **Salford and M28 town attribution.** The reviews prove the outcodes, not the towns. The pages keep the evidence at outcode level. If Ashley maps a job to Swinton, Worsley, Broughton or another town, that can become a named case study later.
 
+## Moston Addendum
+
+Added 2 December 2026. `/moston/` was built after the first audit and checked against the same sources.
+
+| Claim | Source | Status |
+|---|---|---|
+| Moston is about three miles north-east of Manchester city centre, between Blackley, Harpurhey, Newton Heath and Failsworth | Wikipedia Moston; ward boundary sources | Verified as a general location description |
+| Moston Lane runs through the area; Broadhurst Park and its playing fields sit off Lightbowne Road | Friends of Broadhurst Park; Manchester City Council | Verified |
+| Moston Brook marks the boundary with Failsworth | Wikipedia New Moston | Verified |
+| The older streets around Moston Lane have early 20th-century terraces; New Moston has more semis, larger detached houses and newer infill | MEN local history; local property listings | Qualitative property description, softened where needed |
+| M9 and M40 records include EICR/remedial work, a solar panel replacement, a full rewire, lighting, socket/fire repairs and fault finding | `src/_data/reviews.json` M9/M40 reviews | Verified |
+| One M9 job was a solar panel replacement after three panels failed | Checkatrade `019658ce-1552-7cc8-b589-50d836870c63`, 2025-04-21 | Verified |
+| M9 review quote: "Absolutely fantastic work carried out by Ashley. Very reliable and friendly." | Checkatrade `9847462a-46da-4133-a300-aece27d42fcd`, 2023-01-20 | Exact partial quote |
+| M40 review quote: "brilliant job in finding fault" | Checkatrade `30082592-ea0d-4f0a-965c-f4d5d4ebfc60`, 2022-06-17 | Exact partial quote |
+| EICR is £150 plus VAT with same day certificates | Ashley confirmation, 2 December 2026 | Verified |
+| No completed solar installation is claimed in Moston | Page copy review | Verified; only a solar panel replacement and service-area offer are stated |
+
 ## Verification After Corrections
 
-- `npm run build` passed, 305 pages written.
+- `npm run build` passed, 306 pages written.
 - `npm run cpd` found 0 clones.
-- All internal links in the five pages resolve.
+- All internal links in the six pages resolve.
 - Each new page has one H1, a single site-name title suffix and a 145 to 155 character meta description.
 - New pages appear in the sitemap and the areas strip.

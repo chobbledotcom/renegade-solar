@@ -4,12 +4,13 @@ This backlog records search intents that are weak or absent in the current site.
 
 ## Completed December 2026
 
-Five pages built from the Checkatrade postcode audit and the 28-day Search Console export to 3 November 2026:
+Six pages built from the Checkatrade postcode audit and the 28-day Search Console export to 3 November 2026:
 
 - `/ramsbottom/` - 101 Search Console impressions for Ramsbottom solar and battery terms, no existing page.
 - `/cheadle/` - 80 impressions for Cheadle solar terms, no existing page.
 - `/salford/` - 53 impressions for Salford terms, 8 Checkatrade jobs in Salford postcodes (6 in Salford-only districts), no existing page.
 - `/worsley/` - 55 impressions for Worsley solar and battery terms, no existing page.
+- `/moston/` - 10 Checkatrade jobs across M9 and M40, no existing hub. Review-led: zero Moston impressions in the 28-day Search Console export.
 - `/rochdale/solar-and-battery-installations/` - 61 impressions across Rochdale solar and battery queries, existing hub only.
 
 Evidence and ranking: `research/postcode-coverage-gaps.md`. Salford evidence: `research/salford-coverage-evidence-and-plan.md`.
@@ -158,7 +159,7 @@ Recommended page: a case-study-led guide using the rooflight, flat-roof and diff
 ## Medium Priority
 
 - solar panels Salford and battery storage Salford: implemented December 2026 as `/salford/`. Town-level pages (Swinton, Eccles, Walkden) remain evidence-gated.
-- solar panels Moston and electrician Moston: one hub before service variants.
+- solar panels Moston and electrician Moston: implemented December 2026 as `/moston/`. Service variants to follow if Search Console shows demand.
 - solar panels Didsbury and solar panel installer Chorlton: create only genuinely local pages, not generic South Manchester copies.
 - battery storage Manchester city centre and home battery for apartments: use a feasibility guide covering leasehold, freeholder, roof rights, parking and management-company constraints.
 - solar panels for new builds Manchester and in-roof solar panels Manchester: evidence-gated until a completed in-roof installation is documented.
