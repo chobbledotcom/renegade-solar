@@ -14,7 +14,7 @@
 		"serpdino": "node scripts/serpdino.mjs",
 		"correlate-search": "node scripts/correlate-search.mjs",
 		"optimise-photos": "node scripts/optimise-photos.mjs",
-		"cpd": "node scripts/cpd.mjs --min-tokens 38",
+		"cpd": "node scripts/cpd.mjs --min-tokens 37",
 		"cpd:ratchet": "node scripts/cpd-ratchet.mjs"
 	},
 	"dependencies": {

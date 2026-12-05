@@ -26,10 +26,10 @@ We also will not pretend the warranty situation is anything other than what it i
 
 Supporting the GivEnergy systems already installed across Greater Manchester, including the ones we fitted ourselves and the ones fitted by other companies. That means:
 
-- Fault finding and repairs on existing GivEnergy batteries, inverters and EV chargers
-- Electrical safety inspections and servicing, certified to BS 7671 where the work calls for it
-- Integration work around existing GivEnergy kit, such as adding solar, a different brand of battery, or an EV charger
-- Honest advice on whether a repair makes sense or whether replacement equipment would serve you better
+- Repairs and fault finding on GivEnergy batteries, inverters and EV chargers, whether we fitted them or not
+- Safety inspections and servicing, to BS 7671 where the work calls for it
+- Integration with existing GivEnergy kit, such as adding solar or a battery from another brand
+- Plain advice on repair versus replacement
 
 What we can offer on our side is a 5-year minimum warranty on workmanship for work we carry out, and membership of the [HIES](/accreditations/hies-consumer-code/) consumer code, which protects your deposit if anything ever happened to the business.
 
