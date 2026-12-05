@@ -57,7 +57,7 @@ Typical options include:
 - Smart load management where several commercial EV chargers share the supply
 - Monitoring and access controls suited to staff, fleet or visitor use
 
-Ashley is not tied to one manufacturer. [GivEnergy chargers](/givenergy-installer-manchester/) can be considered where a site already uses compatible GivEnergy equipment, while suitable smart chargers can be configured around the site's tariff and operating hours. Product availability, grant eligibility and platform features are checked when the system is quoted rather than assumed for every model.
+Ashley is not tied to one manufacturer. GivEnergy went out of business in 2026, so new [GivEnergy](/givenergy-installer-manchester/) chargers are no longer supplied, but where a site already uses compatible GivEnergy equipment we can keep it running and integrated, while suitable smart chargers from brands we do supply are configured around the site's tariff and operating hours. Product availability, grant eligibility and platform features are checked when the system is quoted rather than assumed for every model.
 
 As an [Octopus Energy Trusted Partner](/accreditations/octopus-trusted-partner/), Renegade can also discuss suitable Octopus chargers and Octopus Energy tariffs where they fit the business. Any current OZEV grant eligibility is checked against the proposed charger, site and applicant before it is included in a quote.
 
