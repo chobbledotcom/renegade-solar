@@ -3,7 +3,7 @@ permalink: /hale-barns/electrical-safety-inspections-eicr/
 redirect_from:
   - /services/electrical-safety-inspections-eicr/hale-barns/
 title: EICR in Hale Barns | £150 + VAT Same Day
-description: Professional EICR electrical inspections in Hale Barns. £150 plus VAT all domestic properties regardless of size, same day certificates. NAPIT registered.
+description: EICR electrical inspections in Hale Barns. £150 plus VAT for any domestic property, same day certificates, NAPIT-registered electrician.
 link_title: EICR Inspection
 heading: EICR Inspections in Hale Barns
 icon: /assets/icons/check.svg
@@ -12,68 +12,62 @@ tags: [hale-barns, eicr]
 
 # EICR Electrical Safety Inspections in Hale Barns
 
-Professional electrical safety inspections in Hale Barns from NAPIT-registered electricians. £150 plus VAT for all domestic properties with same day certificates - regardless of property size.
+An EICR electrical safety inspection in Hale Barns is £150 plus VAT for any domestic property, whatever its size, and the certificate and report are issued the same day. Ashley is a [NAPIT-registered electrician](/accreditations/napit/) (66870) with around twenty years on the tools, working out of Prestwich and covering south Manchester.
 
-## £150 plus VAT for any domestic property
+## What the Hale Barns inspection involves
 
-**Fixed price of £150 plus VAT for any domestic property in Hale Barns** - whether you're in a 4-bed detached or a 7-bed mansion, the price doesn't change.
+We start with a visual check of the installation: the consumer unit, the wiring you can see, sockets, switches, earthing and main bonding. Then come the instrument tests that actually measure condition, including continuity, insulation resistance, earth fault loop impedance and RCD operation. The report sets out the findings by code. A C1 is immediate danger, a C2 is potentially dangerous, a C3 is an improvement worth making, and FI means further investigation is needed to give a proper answer. We explain what each finding means for your property rather than handing over a sheet of codes.
 
-This matters in Hale Barns. The area has some of Greater Manchester's largest residential properties, and some competitors charge £250-350+ for bigger homes. Our flat rate means significant savings for Hale Barns homeowners.
+## Hale Barns properties and what we find
 
-We provide same day certificates and can usually fit you in quickly. EICR inspections are easier to schedule than major electrical work, so we can often accommodate requests at short notice.
+Hale Barns is dominated by large detached houses, and the electrical installation tends to grow with the property. Garages with their own power, garden lighting, gates, security systems, annexes and outbuildings all add circuits, and each one is inspected as part of the job. A big house can have several consumer units or a main board plus a sub-board in an outbuilding, and the report covers the whole lot.
 
-**[Need an EICR in Hale Barns? Get in touch today](/contact/)**
+Extensions and renovations are common in Hale Barns too. A kitchen refit, a loft conversion or a new garden room may have been wired by a different electrician at a different time, with varying standards of workmanship. An EICR is how you find out whether all of that work sits together safely.
 
-## Hale Barns properties
+Age matters as much as size. Some older properties still have consumer units that don't meet current standards, or earthing and bonding that predate modern requirements. We also see modern boards fitted in front of older wiring, which looks reassuring until the testing shows what is behind it.
 
-Hale Barns is dominated by substantial detached properties, many with extensive electrical installations to match their size.
+## The flat EICR price for Hale Barns houses
 
-**Larger properties** have more circuits, more sockets, and often additional features like outbuildings, garages with power supplies, garden lighting, and security systems. All of this needs inspecting, but our price doesn't change based on property size.
+The price is £150 plus VAT for any domestic property in Hale Barns, whether it has four bedrooms or seven and a separate annexe. Some firms scale their EICR price with property size, and on homes of this size that can mean £250 to £350 or more. The flat rate keeps the inspection affordable and means there's no incentive to inflate it.
 
-**Modern executive homes** might seem like they'd be problem-free, but research shows 1 in 5 new builds still have electrical faults. Poor workmanship during rushed construction phases can create issues that only show up during proper testing.
-
-**Properties with extensions and modifications** are common in Hale Barns. Each addition may have been done by different electricians over the years, with varying standards of workmanship. An EICR tells you whether everything is safe and compliant.
+Same day certification is standard. EICR work slots in around our installation work, so we can usually arrange a visit at short notice rather than putting you in a queue.
 
 ## For Hale Barns landlords
 
-With Hale Barns' strong rental market, landlords need to stay on top of electrical safety compliance. **EICR every 5 years plus one for each new tenant** - it's not optional.
+A let property needs an EICR every five years and another at the start of each new tenancy. The [government guidance](https://www.gov.uk/government/publications/electrical-safety-standards-in-the-private-and-social-rented-sectors-guidance) sets out the detail, and the penalties for getting it wrong reach £30,000. Existing tenants must receive the report within 28 days, and new tenants before they move in. If the inspection raises C1, C2 or FI findings, those need addressing within 28 days.
 
-Penalties for non-compliance are serious - fines up to £30,000, plus local authorities can arrange costly remedial work and bill you for it. Give existing tenants the report within 28 days, new tenants before they move in.
+Because Ashley is NAPIT-registered, he can carry out the inspection and the remedial installation work that follows, so you're not passing a report to a second electrician and waiting for another visit.
 
-## For Hale Barns property buyers
+## Buying a property in Hale Barns
 
-**Get an EICR before any money changes hands.** Hale Barns' property prices mean electrical problems can be expensive surprises you don't want.
+Ask for the EICR before completion. Property values here make electrical problems an expensive surprise, and the report gives you hard evidence if the consumer unit, earthing or an outbuilding supply needs work. It is not a legal requirement on a purchase, but solicitors and buyers increasingly ask for one, and it's the cheapest way to know what you're taking on.
 
-Prospective buyers and solicitors are now asking for EICRs. It's not a legal requirement, but people want the confidence that the electrics are safe before committing to a purchase. Given the property values in Hale Barns, it's a sensible precaution.
+If the findings are significant, the repair costs become part of the negotiation rather than a bill that lands after you have moved in.
 
-If we find issues like an outdated consumer unit or inadequate earthing, you can negotiate repair costs off the purchase price. Much better than discovering you need work done after completion.
+## Before your Hale Barns EICR
 
-## Comprehensive EICR testing
+Clear access to the consumer unit, the loft hatch and any outbuilding or garage with power makes the visit quicker, and it helps if someone is there to answer questions about recent work. We work around furniture and stored items rather than asking you to empty a room. You get the certificate and report the same day, and anything that needs putting right is quoted separately with no pressure to book it on the spot.
 
-**Visual inspection** covers all visible wiring, switches, sockets, and your consumer unit. We check for damage, signs of overheating, and general condition.
+## Common Hale Barns EICR questions
 
-**Detailed electrical testing** using calibrated equipment includes continuity testing, insulation resistance measurement, earth fault loop impedance testing, and RCD operation checks. This is proper technical assessment, not just a quick visual check.
+### How long does an EICR take in Hale Barns?
 
-**Same day certification** - you get your EICR certificate and comprehensive report explaining any findings in terms that make sense.
+A domestic EICR usually takes a few hours. A large Hale Barns property with outbuildings, a garage supply or several consumer units takes longer, but the certificate and report are still issued the same day.
 
-## When we find issues
+### Does the price change for a bigger Hale Barns house?
 
-**No pressure, just clear explanations.** If we discover problems, we explain what's wrong, why it matters, and what needs doing. You get honest quotes for any remedial work without inflated prices or unnecessary extras.
+No. The EICR is £150 plus VAT whether the property is a four-bed house or a seven-bed home with an annexe. The flat price is one of the reasons Hale Barns homeowners use us for the electrical safety inspection rather than a firm that scales its fee with the size of the house.
 
-We can handle any electrical issues discovered during inspection. Why complicate things by involving multiple contractors? Remedial work gets scheduled quickly.
+### Do I need to be there for the inspection?
 
-**[Need electrical work sorted after an inspection? We cover all electrical services](/services/)**
+It helps. Someone who can answer questions about recent extensions, a new kitchen or an outbuilding makes the inspection quicker and more accurate. If you can't be there, we can arrange access another way.
 
-## Hale Barns EICR questions
+### What happens after a Hale Barns EICR?
 
-**Is it really £150 for any size property?** Yes. Whether you're in a 4-bed family home or a 10,000 square foot property, the price is £150 plus VAT.
-
-**How quickly can you schedule an inspection?** Usually within a few days. Hale Barns is well within our regular coverage area.
-
-**Do you work with estate agents and solicitors?** We work with buyers, sellers, landlords, and tenants throughout Hale Barns. Professional service that estate agents and solicitors trust.
+We explain the findings, put the remedial price breakdown in front of you and book the work in. On a large Hale Barns house with outbuildings, one registered electrician covering the inspection and the fix keeps the paperwork and the warranty in one place.
 
 ## Nearby areas
 
-We also cover [Hale](/hale/electrical-safety-inspections-eicr/), [Altrincham](/altrincham/electrical-safety-inspections-eicr/), Bowdon, and surrounding areas.
+We also carry out [EICR inspections in Hale](/hale/electrical-safety-inspections-eicr/) and [Altrincham](/altrincham/electrical-safety-inspections-eicr/), and cover Bowdon and the surrounding south Manchester towns. The [Hale Barns electrical services](/hale-barns/) hub covers solar, batteries and EV charging for the same area. General [electrical testing](/services/electrical-testing/) and [consumer unit upgrades](/services/consumer-unit-upgrades/) are available across the same area.
 
 **[Book your Hale Barns EICR inspection today](/contact/)**

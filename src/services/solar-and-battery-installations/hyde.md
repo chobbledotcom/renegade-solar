@@ -12,52 +12,54 @@ tags: [hyde]
 gallery_tags: [hyde]
 ---
 
-Looking for a solar panel installer in Hyde? We're Renegade Solar, led by Ashley, working across Greater Manchester and beyond. With a [{{ reviews.averageRating | round: 2 }}/10 Checkatrade rating](https://www.checkatrade.com/trades/renegadeelectrical/) and MCS certification, we've completed installations across Hyde including work on new build developments.
+We fit [solar panel and battery installations](/services/solar-and-battery-installations/) across Hyde and the rest of Tameside. Renegade Solar is an [MCS-certified installer](/accreditations/mcs-certified/) based in Prestwich, and Ashley has over 20 years of electrical experience behind him. Our gallery includes recent new-build work in Hyde, with panels and batteries fitted house by house.
 
-## New Build Solar Specialists
+## New-build solar in Hyde
 
-Our gallery shows recent work on new build properties in Hyde – multiple houses fitted with solar panels and battery systems. New builds are ideal for solar because you can get everything right from day one: optimal panel positioning, integrated battery storage, and proper cable routing without needing to retrofit.
+New builds are the easiest properties to get right. The roof is new, the layout is known before anything is fitted, and the cable routes can be planned before the plaster goes on. We've fitted solar panels and battery systems across new-build houses in Hyde, working through the development with the same team and the same design each time.
 
-If you're buying or building a new property in Hyde, getting solar installed early means you'll benefit from lower energy bills right from move-in day.
+Getting solar in at the start also means the inverter, isolation and battery position can be chosen around the house rather than squeezed into whatever space is left. That keeps cable runs short, the consumer unit tidy and the installation easy to service later.
 
-## Why Choose Renegade Solar
+If you're buying or building in Hyde, the same logic applies. A solar system designed with the property rather than bolted on afterwards usually looks better and performs better.
 
-As an MCS-certified installer (certification number [NAP-66870](https://mcscertified.com/find-an-installer/)), your system will qualify for the Smart Export Guarantee. Without MCS certification, you can't get paid for electricity you export back to the grid – so this really matters.
+## Older housing in Hyde
 
-We're NAPIT-registered (66870) for electrical safety, an Octopus Energy Trusted Partner, and part of Green Economy's curated network of sustainable businesses. Ashley oversees everything from initial survey through to grid connection and Smart Export Guarantee applications.
+Not every Hyde property is new. Victorian terraces, post-war semis and renovated period homes all take solar, but the survey matters more. Roof condition comes first: if the covering is near the end of its life, it's worth sorting that before panels go on, and we'll say so rather than hide it.
 
-## Traditional Properties Too
+Hyde sits below Werneth Low and the hills on the edge of the Peak District, so some streets have a horizon or tree line that affects morning and evening sun. We look at how shade moves across the roof during the day rather than assuming a south-facing slope is automatically the best one.
 
-Not in a new build? We've worked on all types of Hyde properties. Victorian terraces, semi-detached houses, modern renovations – whatever your property type, we'll give you honest advice about what solar setup will work best.
+Extensions, dormers and rooflights interrupt the usable roof area on plenty of older homes here. The array gets designed around them, and where the roof is not suitable, a [battery-only system](/services/home-battery-installations/) can still cut bills on a time-of-use tariff.
 
-## Solar Works Well in Greater Manchester
+## System sizing and batteries
 
-Hyde gets the same weather as the rest of Greater Manchester, which is actually fine for solar. Rain keeps panels clean by washing away dust and dirt that would otherwise reduce efficiency. Your system generates electricity all year round – summer months cover most of your usage, winter still provides decent returns.
+Most Hyde homes suit a 4 to 6kW system, roughly 10 to 15 panels, with larger houses and higher consumption taking 6 to 8kW or more. We size around your bills and roof, not a package list, and the survey settles the orientation, shading and structural questions.
 
-According to [Ofgem's latest data](https://www.ofgem.gov.uk/publications/smart-export-guarantee-annual-report-april-2023-march-2024), over £30 million was paid out last year through the Smart Export Guarantee scheme. That's real money going back to homeowners.
+A battery makes the most of the generation by storing daytime output for the evening. It also lets you charge on cheap overnight electricity on tariffs such as Octopus Intelligent or Go, then use that power during the expensive periods. For households with an electric car, pairing a [home EV charger](/services/electric-vehicle-charger-installations/) with solar and a battery covers both the house and the car from the same cheap window.
 
-## Battery Storage Maximises Savings
+## Equipment and warranties
 
-Adding battery storage means you use solar power in the evening when everyone's home and electricity demand is highest. You can also charge your battery overnight on cheap electricity if you're on a time-of-use tariff, then use that stored power during expensive peak hours.
+We're approved installers for AlphaESS and Solax batteries and inverters, and fit panels from manufacturers we trust, mainly DMEGC and Trina Vertex. Panel warranties commonly run 25 to 30 years and battery warranties around 10 years. Monitoring is included where the equipment supports it, so you can see what the system is generating and catch a fault early.
 
-For Hyde households wanting to properly cut their energy bills, battery storage makes good sense. The new build properties we've worked on in Hyde all had battery systems installed, and those homeowners are seeing excellent savings.
+If you have a preferred brand, we'll fit it. We're not tied to a narrow range.
 
-## Coverage Across Hyde
+## Planning and paperwork
 
-We serve all parts of Hyde and the surrounding areas, including Gee Cross, Flowery Field, Newton, and Godley. Being willing to travel means Hyde residents get the same quality service and attention to detail as our Prestwich neighbours.
+Most domestic installations are permitted development. Conservation areas, listed buildings and unusual roof positions can require additional checks, and we don't promise approval without looking at the property. On the electrical side we handle the DNO notification, the MCS certification that supports Smart Export Guarantee payments, and commissioning to BS 7671.
 
-## Honest Advice, Quality Work
+## The installation
 
-When you enquire with us, a qualified electrician surveys your property and designs your system - not a salesperson. This means you get honest, technically informed advice from someone who understands the work involved.
+A standard residential installation usually takes one to two days, subject to scaffold, roof, electrical and weather conditions. Scaffolding and roofing are the only parts we outsource, with the roofing done by the same firm for years. The electrical work stays in-house, and we include two years of routine maintenance. Before we leave, we commission the system and walk you through the monitoring. Every Hyde installation is certified to BS 7671, the electrical safety standard, by our own team from the Prestwich base.
 
-With over 20 years' experience, we'll give you straight advice about whether solar's right for your property. No pressure, no overselling – just honest information about costs, returns, and what you can realistically expect.
+## Why a local installer
 
-One Prestwich customer put it well: "Another electrician convinced us we needed a whole house rewire. After inspecting, Ashley let us know it was fully unnecessary and we just needed a new fuse board. He saved us thousands of pounds with that first visit."
+A local installer is around for the follow-up questions. Ashley surveys, designs and oversees the work himself, and there's no salesperson between you and the electrician doing the job. That matters more on an older property, where the survey often turns up something a desktop quote would have missed.
 
-That's the approach we take with every job – tell you what you need, not what'll make the biggest invoice.
+## Coverage across Hyde and Tameside
 
-## Ready to Cut Your Energy Bills?
+We serve all parts of Hyde, including Gee Cross, Godley, Newton and Flowery Field, and travel across Tameside and the surrounding area. MCS certification is what qualifies a Hyde installation for the Smart Export Guarantee, and [Ofgem's report for 2023-24](https://www.ofgem.gov.uk/publications/smart-export-guarantee-annual-report-april-2023-march-2024) shows over £30 million was paid out through the scheme. For work further afield, see the full solar and battery installation service and our [Stockport solar page](/stockport/solar-and-battery-installations/).
 
-Solar panels with battery storage offer genuine savings for Hyde residents. We'll give you straightforward advice about what'll work for your property.
+## Get started
 
-[Get in touch](/contact/) today to discuss solar for your Hyde property.
+We hold MCS certification (number NAP-66870), which is what qualifies your installation for Smart Export Guarantee payments, and Ashley is a [NAPIT-registered electrician](/accreditations/napit/) (66870). For the wider picture on period roofs, see our guide to [conservation areas and period properties](/solar-panels-conservation-areas-period-properties/).
+
+[Contact us](/contact/) for a no-obligation chat about solar for your Hyde property.
