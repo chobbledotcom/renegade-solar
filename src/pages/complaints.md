@@ -58,28 +58,29 @@ You should complain as soon as possible after the issue occurs or when you becom
 7. We keep notes of all contact with the customer while we work to resolve the complaint, including phone calls.
 8. We send the customer our findings and a summary of what we have done within 10 working days of receiving the complaint.
 9. When we can, we try to resolve complaints more quickly and informally, such as with a phone call. We still record these complaints.
-10. We will not take legal action against a customer without first trying to resolve the problem through this procedure and the Renewable Energy Consumer Code's dispute resolution process.
+10. We will not take legal action against a customer without first trying to resolve the problem through this procedure and the applicable MCS or TrustMark dispute resolution process.
 11. We review the Complaints Log regularly to see if we need to make changes to prevent similar complaints.
 
 ## If We Cannot Resolve Your Complaint
 
 If we cannot resolve a complaint or the customer is not satisfied with what we offer, we will tell them where they can take their complaint next.
 
-### MCS Certification Body
+### MCS (Microgeneration Certification Scheme)
 
-If the complaint is about technical parts of a solar PV system installation, we will direct the customer to our MCS installer certification body.
-
-The MCS Helpdesk is open Monday to Friday, 9.00am to 4.30pm (closed on bank holidays).
+If the complaint is about an MCS-certified installation (such as solar PV or battery storage) and we have not been able to resolve it with you, you can escalate the complaint to MCS, which acts as the single point of contact for complaints about MCS-certified installations and installers.
 
 - **Phone:** 0333 103 8130
-- **Email:** hello@mcscertified.com
-- **Website:** [mcscertified.com/about-us/contact-us](https://mcscertified.com/about-us/contact-us/)
+- **Email:** mcscomplaints@mcscertified.com
+- **Post:** MCS, First Floor, Violet 3, Sci-Tech Daresbury, Keckwick Lane, Daresbury, Cheshire, WA4 4AB
+- **Website:** [mcscertified.com/consumers/consumer-complaints/what-to-do-if-things-go-wrong](https://mcscertified.com/consumers/consumer-complaints/what-to-do-if-things-go-wrong/)
 
-### Renewable Energy Consumer Code (RECC)
+If a complaint remains unresolved after MCS's investigation, eligible domestic disputes can be escalated to free independent Alternative Dispute Resolution (ADR) through MCS's ADR partner, the Dispute Resolution Ombudsman (operating as The Furniture & Home Improvement Ombudsman).
 
-If the complaint is about customer service parts of a solar PV system installation, we will direct the customer to the Renewable Energy Consumer Code.
+### TrustMark
 
-Information about the RECC dispute resolution process is in the 'How to Complain' section at: [recc.org.uk/consumers/how-to-complain](https://www.recc.org.uk/consumers/how-to-complain)
+For work covered by our [TrustMark registration](/accreditations/trustmark/) (firm reference 3127838), TrustMark operates a three-stage complaints process: first with us, then through our scheme provider ([NAPIT](https://www.napit.org.uk/complaints/)), and if still unresolved, through TrustMark's independent dispute resolution service provided by the Dispute Resolution Ombudsman (DRO).
+
+Information about the TrustMark process is at: [trustmark.org.uk/homeowner/support/complaints-process](https://www.trustmark.org.uk/homeowner/support/complaints-process)
 
 **Please note:** These schemes will not usually look into a complaint until we have had a chance to try to resolve it.
 

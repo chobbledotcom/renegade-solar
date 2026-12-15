@@ -101,7 +101,7 @@ We don't publish package prices, because an honest number depends on the roof, t
 
 ## Aftercare
 
-We're available for any questions or issues with the new installation. Two years' routine maintenance is included as standard.
+We're available for any questions or issues with the new installation. Every solar installation comes with our 6-year workmanship warranty - backed by [Qualitymark Protection](/accreditations/qualitymark-protection/) for an insurance-backed guarantee and financial protection - alongside two years' routine maintenance as standard.
 
 All equipment comes with at least a 5-year warranty, and some panels carry warranties up to 30 years. We mainly use [DMEGC](/dmegc-solar-panel-installer-manchester/) and [Trina Vertex](/trina-vertex-solar-panel-installer-manchester/) panels - both have long warranties and tend to perform reliably on Manchester roofs.
 

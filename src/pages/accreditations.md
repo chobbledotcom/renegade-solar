@@ -1,6 +1,6 @@
 ---
 title: Accreditations
-description: The accreditations behind Renegade Solar - MCS certification NAP-66870, NAPIT, TrustMark, HIES, Octopus Energy Trusted Partner and verified Checkatrade reviews.
+description: The accreditations behind Renegade Solar - MCS (NAP-66870), NAPIT, TrustMark, Qualitymark Protection, Octopus Energy Trusted Partner and Checkatrade.
 permalink: /accreditations/
 layout: accreditations.html
 noindex: false

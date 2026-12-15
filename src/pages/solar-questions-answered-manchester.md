@@ -52,7 +52,7 @@ Start on a Monday, usually finished by Friday, sometimes earlier, weather permit
 
 ## What about warranty and certification?
 
-Ten years on the batteries, ten years on the inverters, 30 years on the panels, and a five year workmanship warranty from us on everything we have installed. We are [MCS-certified](/accreditations/mcs-certified/) as well, number NAP-66870, which is what makes the installation eligible for Smart Export Guarantee payments from your supplier.
+On camera Ashley quotes ten years on the batteries, ten years on the inverters, 30 years on the panels, and five years on workmanship - since filming, we have increased that to a 6-year workmanship warranty on every solar installation, backed by [Qualitymark Protection](/accreditations/qualitymark-protection/) for an insurance-backed guarantee and financial protection. We are [MCS-certified](/accreditations/mcs-certified/) as well, number NAP-66870, which is what makes the installation eligible for Smart Export Guarantee payments from your supplier.
 
 ## And the quote costs nothing
 

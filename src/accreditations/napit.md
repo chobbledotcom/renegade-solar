@@ -53,7 +53,7 @@ Renegade Solar averages [9.96/10 from 172 reviews](/reviews/).
 
 Under the [NAPIT Work Quality Guarantee](https://www.napit.org.uk/downloads/NAPIT_work_guarantee_terms_and_conditions_170518.pdf), the installer must put right breaches of the Building Regulations on qualifying domestic work for six years from installation. The work must fall within the installer's Competent Person Scheme registration, be notified to NAPIT and appear on a valid Building Regulations Compliance Certificate.
 
-NAPIT doesn't pay compensation or cover equipment failure, such as an inverter breaking down. If your solar installer stops trading, check your handover pack for an insurance-backed warranty. That cover can take priority.
+NAPIT doesn't pay compensation or cover equipment failure, such as an inverter breaking down. If your solar installer stops trading, check your handover pack for an [insurance-backed warranty](/accreditations/qualitymark-protection/). That cover can take priority.
 
 ## How do I raise a problem?
 

@@ -56,6 +56,6 @@ We cover all of Stockport including:
 
 ## Ready to Go Solar in Stockport?
 
-As an [MCS-certified installer](/accreditations/mcs-certified/) (certification number [NAP-66870](https://mcscertified.com/find-an-installer/)), we ensure your installation qualifies for Smart Export Guarantee payments. We're also proud to be accredited by [NAPIT](/accreditations/napit/), [HIES Consumer Code](/accreditations/hies-consumer-code/), and are an [Octopus Energy Trusted Partner](/accreditations/octopus-trusted-partner/).
+As an [MCS-certified installer](/accreditations/mcs-certified/) (certification number [NAP-66870](https://mcscertified.com/find-an-installer/)), we ensure your installation qualifies for Smart Export Guarantee payments. Alongside MCS, we're registered with [NAPIT](/accreditations/napit/), accredited by [Qualitymark Protection](/accreditations/qualitymark-protection/) for insurance-backed guarantees and financial protection on our 6-year solar workmanship warranty, and recognised as an [Octopus Energy Trusted Partner](/accreditations/octopus-trusted-partner/).
 
 [Contact us today](/contact/) for a free, no-obligation consultation about your Stockport property's solar potential. We'll respond within 48 hours to arrange a convenient time to visit.

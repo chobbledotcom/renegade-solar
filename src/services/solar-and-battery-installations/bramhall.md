@@ -60,7 +60,7 @@ A standard residential solar installation usually takes one to two days, subject
 
 ## Accreditations and guarantees
 
-We're accredited by [NAPIT](/accreditations/napit/) and work to the [HIES Consumer Code](/accreditations/hies-consumer-code/), and Octopus Energy lists us as an [Octopus Trusted Partner](/accreditations/octopus-trusted-partner/). MCS certification (NAP-66870) is what qualifies a Bramhall solar installation for Smart Export Guarantee payments. That MCS number is the first thing to check on any solar quote you're comparing.
+We're accredited by [NAPIT](/accreditations/napit/) and registered with [Qualitymark Protection](/accreditations/qualitymark-protection/) for insurance-backed guarantees and financial protection backing our 6-year solar workmanship warranty, and Octopus Energy lists us as an [Octopus Trusted Partner](/accreditations/octopus-trusted-partner/). MCS certification (NAP-66870) is what qualifies a Bramhall solar installation for Smart Export Guarantee payments. That MCS number is the first thing to check on any solar quote you're comparing.
 
 ## Why a local installer
 

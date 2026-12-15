@@ -42,6 +42,6 @@ We cover all of Radcliffe including the town centre, Black Lane, Ainsworth Road,
 
 ## Getting started
 
-As an [MCS-certified installer](/accreditations/mcs-certified/) (NAP-66870), your installation qualifies for Smart Export Guarantee payments. We're also [NAPIT-registered](/accreditations/napit/) for electrical safety, an [Octopus Energy Trusted Partner](/accreditations/octopus-trusted-partner/), and accredited by the [HIES Consumer Code](/accreditations/hies-consumer-code/).
+As an [MCS-certified installer](/accreditations/mcs-certified/) (NAP-66870), your installation qualifies for Smart Export Guarantee payments. We're also [NAPIT-registered](/accreditations/napit/) for electrical safety, an [Octopus Energy Trusted Partner](/accreditations/octopus-trusted-partner/), and registered with [Qualitymark Protection](/accreditations/qualitymark-protection/) for insurance-backed guarantees and financial protection covering our 6-year workmanship warranty.
 
 [Contact us](/contact/) for a straightforward conversation about solar for your Radcliffe property.

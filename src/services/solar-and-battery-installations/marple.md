@@ -61,6 +61,6 @@ We cover all of Marple including:
 
 ## Ready for Solar in Marple?
 
-As [MCS-certified installers](/accreditations/mcs-certified/) (certification number [NAP-66870](https://mcscertified.com/find-an-installer/)), your installation qualifies for Smart Export Guarantee payments. We're also accredited by [NAPIT](/accreditations/napit/), [HIES Consumer Code](/accreditations/hies-consumer-code/), and are an [Octopus Energy Trusted Partner](/accreditations/octopus-trusted-partner/).
+As [MCS-certified installers](/accreditations/mcs-certified/) (certification number [NAP-66870](https://mcscertified.com/find-an-installer/)), your installation qualifies for Smart Export Guarantee payments. We also hold [NAPIT](/accreditations/napit/) registration, [Qualitymark Protection](/accreditations/qualitymark-protection/) accreditation providing insurance-backed guarantees and financial protection alongside our 6-year workmanship warranty, and [Octopus Energy Trusted Partner](/accreditations/octopus-trusted-partner/) status.
 
 [Contact us](/contact/) for a free consultation about your Marple property. We'll respond within 48 hours to arrange a survey at a time that suits you.

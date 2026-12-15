@@ -65,6 +65,6 @@ We also cover [Hale](/hale/solar-and-battery-installations/), [Altrincham](/altr
 
 ## Get started
 
-Being an MCS-certified installer (number [NAP-66870](https://mcscertified.com/find-an-installer/)) lets your installation earn Smart Export Guarantee payments. That MCS number is worth checking on any installer quote you compare us against. As your local installer we handle the survey, the design, and the commissioning ourselves, so nothing gets lost between companies. You'll also find us accredited by [NAPIT](/accreditations/napit/), signed up to the [HIES Consumer Code](/accreditations/hies-consumer-code/), and listed by Octopus Energy as a [Trusted Partner](/accreditations/octopus-trusted-partner/).
+Being an MCS-certified installer (number [NAP-66870](https://mcscertified.com/find-an-installer/)) lets your installation earn Smart Export Guarantee payments. That MCS number is worth checking on any installer quote you compare us against. As your local installer we handle the survey, the design, and the commissioning ourselves, so nothing gets lost between companies. You'll also find us accredited by [NAPIT](/accreditations/napit/), registered with [Qualitymark Protection](/accreditations/qualitymark-protection/) for insurance-backed guarantees and financial protection behind our 6-year workmanship warranty, and listed by Octopus Energy as a [Trusted Partner](/accreditations/octopus-trusted-partner/).
 
 [Contact us](/contact/) for a no-obligation chat about your Hale Barns property's solar potential.

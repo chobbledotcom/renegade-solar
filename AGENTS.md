@@ -52,7 +52,7 @@ Use these accurately and link to the relevant accreditation page where possible:
 - Octopus Energy Trusted Partner
 - TrustMark
 - NAPIT
-- HIES consumer protection
+- Qualitymark Protection (insurance-backed guarantees and MCS-approved financial protection; Renegade is no longer a HIES installer and does not claim Qualitymark deposit protection)
 - Checkatrade profile and verified reviews
 
 Ratings and review counts change. Read `src/_data/reviews.json` and the current source profile rather than copying an old number from a social post. Do not present a screenshot from 2024 as the current rating.
@@ -72,7 +72,7 @@ Ratings and review counts change. Read `src/_data/reviews.json` and the current 
 - Battery storage to increase self-consumption.
 - Detailed assessment, roof survey, structural considerations, system design, 3D modelling, generation projections, and payback calculations.
 - MCS-certified equipment and installation for Smart Export Guarantee eligibility.
-- Commissioning, handover, monitoring guidance, aftercare, and two years of routine maintenance.
+- Commissioning, handover, monitoring guidance, aftercare, two years of routine maintenance, and a 6-year workmanship warranty with every solar installation backed by a Qualitymark Protection insurance-backed guarantee and financial protection.
 - Standard residential installations are commonly completed in one to two days, subject to roof, scaffold, electrical, and weather conditions.
 - Electrical work is certified to the applicable BS 7671 requirements.
 
@@ -161,7 +161,7 @@ Ashley walks round his own house with electrician Conor answering the five quest
 - Daily pattern: the batteries charge from the panels while the house is out during the day, run the house in the evening, and can charge overnight from the grid at off-peak rates.
 - Equipment does not have to go indoors. Batteries are no longer fitted in lofts because of lithium battery safety guidance; outside on a gable end is the safest and best place.
 - His own bill is around £40 a month including the standing charge, with the electric van charging overnight. The diesel van it replaced cost about £250 a month in fuel.
-- Warranty terms as he states them on camera: 10 years on batteries, 10 years on inverters, 30 years on panels, and a 5 year workmanship warranty from Renegade.
+- Warranty terms as he states them on camera: 10 years on batteries, 10 years on inverters, 30 years on panels, and a 5 year workmanship warranty from Renegade. (Note: since the video was filmed, Renegade increased the workmanship warranty on every solar installation to 6 years, backed by a Qualitymark Protection insurance-backed guarantee and financial protection.)
 - Cost range he gives customers: £6,000 to £12,000 depending on panel count and battery capacity. The design and quote are free.
 - Install timing as described on camera: typically done within a week, starting Monday and finishing by Friday, sometimes earlier, weather permitting.
 - The company is not affiliated to any manufacturer, the team are electricians rather than just solar installers, and they are local - Middleton, Moston, Chadderton and Blackley.
@@ -240,7 +240,7 @@ Use modelled estimates for the customer's actual property and tariff where possi
 
 - Direct contact with Ashley and no commissioned salespeople or call centres.
 - Installation completed by the in-house team, with only scaffolding and roofing outsourced, with the roofing done by the same long-standing firm.
-- MCS, NAPIT, TrustMark, HIES, and Octopus Energy Trusted Partner credentials.
+- MCS, NAPIT, TrustMark, Qualitymark Protection, and Octopus Energy Trusted Partner credentials.
 - A qualified electrician leading solar, battery, EV charger, inspection, and broader electrical work.
 - Experience with standard pitched roofs, flat roofs, rooflights, irregular layouts, mixed roof sections, ground arrays, new builds, renovations, and traditional Greater Manchester properties.
 - Clear design, monitoring, commissioning, and aftercare.

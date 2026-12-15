@@ -16,7 +16,7 @@ faqs:
   - q: "Can you fit a battery without solar panels?"
     a: "Yes. A standalone battery can charge overnight on an off-peak tariff and cover the expensive hours, which suits a house where the roof is shaded or panels aren't practical."
   - q: "What warranty comes with the installation?"
-    a: "Panels commonly carry manufacturer warranties of 25 to 30 years, and the workmanship is covered by our own warranty. The exact terms depend on the equipment selected and are set out in the quote."
+    a: "Panels commonly carry manufacturer warranties of 25 to 30 years, and every solar installation includes our 6-year workmanship warranty backed by Qualitymark Protection for an insurance-backed guarantee and financial protection. Exact equipment terms depend on the kit selected and are set out in the quote."
 ---
 
 We install solar panels and battery storage across Rochdale, Heywood and the villages up towards Littleborough and the Pennine edge. Renegade Solar is an MCS-certified installer (NAP-66870), and the work is surveyed and designed by Ashley, a NAPIT-registered electrician (66870), before being carried out by the in-house Renegade Solar team. We are based in Prestwich, and the route over through Middleton means Rochdale is regular ground for us.
@@ -43,7 +43,7 @@ For businesses around Rochdale, Heywood and the industrial estates, the [commerc
 
 Every job starts with a survey by Ashley. He looks at the roof, the shade, the condition of the covering, the consumer unit, the earthing and the route for the DC and AC cabling. The design follows from that, with a written quote and a generation projection modelled on the property rather than a brochure figure.
 
-Scaffolding and roofing are the only trades we bring in, and the roofing firm has worked with us for years. The panels, inverter, battery and electrical work are installed by the in-house team. A standard residential installation is commonly completed in one to two days, subject to the roof, the scaffold, the electrical work and the weather. Commissioning includes testing, handover, monitoring guidance and two years of routine maintenance. Panels commonly carry manufacturer warranties of 25 to 30 years, and the workmanship is covered by our own warranty.
+Scaffolding and roofing are the only trades we bring in, and the roofing firm has worked with us for years. The panels, inverter, battery and electrical work are installed by the in-house team. A standard residential installation is commonly completed in one to two days, subject to the roof, the scaffold, the electrical work and the weather. Commissioning includes testing, handover, monitoring guidance and two years of routine maintenance. Panels commonly carry manufacturer warranties of 25 to 30 years, and every solar installation carries our 6-year workmanship warranty.
 
 ## Local electrical work and the Bowlee project
 
@@ -53,6 +53,6 @@ The bigger local project is the new-build home in Bowlee, Heywood. Renegade desi
 
 ## Why use Renegade Solar?
 
-Customers deal with Ashley rather than a call centre or a commissioned sales team. He does every survey himself and remains involved through design, installation and commissioning. The company is MCS-certified (NAP-66870), NAPIT-registered (66870), TrustMark registered, HIES consumer protection and an Octopus Energy Trusted Partner. The credentials matter for Smart Export Guarantee eligibility and for the consumer protection that sits around the job.
+Customers deal with Ashley rather than a call centre or a commissioned sales team. He does every survey himself and remains involved through design, installation and commissioning. The company is [MCS-certified](/accreditations/mcs-certified/) (NAP-66870), [NAPIT-registered](/accreditations/napit/) (66870), [TrustMark](/accreditations/trustmark/) registered, [Qualitymark Protection](/accreditations/qualitymark-protection/) accredited for insurance-backed guarantees and financial protection, and an [Octopus Energy Trusted Partner](/accreditations/octopus-trusted-partner/). The credentials matter for Smart Export Guarantee eligibility and for the workmanship protection that sits around the job.
 
 If you are thinking about solar panels or battery storage in Rochdale, [get in touch](/contact/) and Ashley will come out and put real numbers in front of you.

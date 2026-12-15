@@ -47,13 +47,11 @@ TrustMark is the UK Government's only endorsed quality scheme for tradespeople w
 
 [Verify on TrustMark Website](https://www.trustmark.org.uk/firms/Renegade%20Electrical%20Ltd-3127838-M24%202SY?id=d1ab999e-e5ee-4710-a5d0-5629c24a2034) | [Learn More](/accreditations/trustmark/)
 
-## HIES Consumer Code Member
+## Qualitymark Protection Accredited Installer
 
-**Member Number:** R302-047
+Qualitymark Protection provides insurance-backed guarantees and MCS-approved financial protection for our installations, backing our 6-year workmanship warranty on every solar installation if the business were ever to cease trading. Qualitymark Protection Ltd is authorised and regulated by the Financial Conduct Authority (FRN 629677).
 
-The Home Energy Installation Systems (HIES) Consumer Code provides comprehensive consumer protection throughout the solar panel installation process.
-
-[Verify on HIES Website](https://search.hiesscheme.org.uk/renegade-electrical-ltd-R399-800) | [Learn More](/accreditations/hies-consumer-code/)
+[Visit Qualitymark Protection](https://qualitymark.co.uk/) | [Learn More](/accreditations/qualitymark-protection/)
 
 ## Checkatrade Member
 

@@ -534,7 +534,7 @@ const checkMetaDescriptionLength = (x) => {
 const SERVICE_TERM_RE =
   /\b(solar|battery|ev charger|electric vehicle|eicr|electrical|electrician)\b/i;
 const CREDENTIAL_TERM_RE =
-  /\b(MCS|TrustMark|NAPIT|HIES|Octopus|Checkatrade|Trustpilot)\b/i;
+  /\b(MCS|TrustMark|NAPIT|Qualitymark|Octopus|Checkatrade|Trustpilot)\b/i;
 
 const checkMetaKeywords = (x) => {
   const meta = x.metaDescription;
@@ -762,7 +762,7 @@ const checkMcsNumber = (x) => {
 };
 
 // AGENTS.md credentials: MCS, Octopus Trusted Partner, TrustMark, NAPIT,
-// HIES, Checkatrade. Selling pages should state at least one with a link;
+// Qualitymark Protection, Checkatrade. Selling pages should state at least one with a link;
 // every page already carries the accreditation band from the layout, so
 // other page types are not penalised for the copy alone.
 const checkCredentials = (x) => {
@@ -773,7 +773,7 @@ const checkCredentials = (x) => {
   const linked = x.links.some((l) => l.href.startsWith("/accreditations/"));
   if (hit && linked) return ["PASS", 1, "credential stated and linked"];
   if (hit) return ["WARN", 0.5, "credential stated but no accreditation link"];
-  return ["WARN", 0, "no MCS/TrustMark/NAPIT/HIES/Octopus/Checkatrade mention"];
+  return ["WARN", 0, "no MCS/TrustMark/NAPIT/Qualitymark/Octopus/Checkatrade mention"];
 };
 
 // Review figures drift (reviews.json is the source of truth). A page quoting
@@ -1093,7 +1093,7 @@ const JEV_CHECKS = [
     "Google's rater guidelines: 'consider the extent to which the content creator or the " +
       "website is known as a go-to source for the topic'; raters look for reputation from " +
       "independent sources. How authoritative does the business behind this page come across? " +
-      "Signals: MCS certification number NAP-66870 used precisely, NAPIT, TrustMark, HIES, " +
+      "Signals: MCS certification number NAP-66870 used precisely, NAPIT, TrustMark, Qualitymark Protection, " +
       "Octopus Energy Trusted Partner, the 9.96/10 Checkatrade rating, attributed customer " +
       "reviews, the University of Manchester work, and links in `internal_links` to " +
       "accreditation pages and related services. Unsupported self-descriptions like 'leading' " +
@@ -1496,7 +1496,7 @@ const buildJevState = (x, siblings) => ({
     name: "Renegade Solar (Renegade Electrical Ltd)",
     who: "solar panel, battery storage and EV charger installer in North Manchester, run by Ashley Merritt, a qualified electrician with over twenty years' experience including ten on commercial projects, trading since 2018",
     context:
-      "MCS-certified, certification number NAP-66870 (administered through NAPIT, member 66870); TrustMark, HIES consumer protection and Octopus Energy Trusted Partner; " +
+      "MCS-certified, certification number NAP-66870 (administered through NAPIT, member 66870); TrustMark, Qualitymark Protection (insurance-backed guarantees and financial protection, backing a 6-year workmanship warranty on every solar installation) and Octopus Energy Trusted Partner; " +
       `${reviewsFacts().averageRating}/10 from ${reviewsFacts().total} verified reviews; ` +
       "based in Prestwich, serving North Manchester and Greater Manchester; in-house installation team, with scaffolding and roofing the only parts outsourced and the electrical work never subcontracted; customers deal directly with Ashley, no call centre or commissioned sales team",
   },

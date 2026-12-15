@@ -225,7 +225,7 @@ module.exports = async (eleventyConfig) => {
 					"MCS Certified (NAP-66870)",
 					"TrustMark Registered",
 					"NAPIT Registered (66870)",
-					"HIES Consumer Code Member",
+					"Qualitymark Protection Accredited Installer",
 					"Octopus Energy Trusted Partner",
 				],
 				sameAs,

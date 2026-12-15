@@ -31,7 +31,7 @@ Supporting the GivEnergy systems already installed across Greater Manchester, in
 - Integration with existing GivEnergy kit, such as adding solar or a battery from another brand
 - Plain advice on repair versus replacement
 
-What we can offer on our side is a 5-year minimum warranty on workmanship for work we carry out, and membership of the [HIES](/accreditations/hies-consumer-code/) consumer code, which protects your deposit if anything ever happened to the business.
+On our side, every solar installation we carry out comes with a 6-year workmanship warranty, and as a [Qualitymark Protection](/accreditations/qualitymark-protection/) accredited installer we provide insurance-backed guarantees and financial protection to back that written cover if Renegade Solar ever stopped trading.
 
 ## If you are considering replacement
 

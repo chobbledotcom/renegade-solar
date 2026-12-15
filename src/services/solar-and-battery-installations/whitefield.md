@@ -1,7 +1,7 @@
 ---
 permalink: /whitefield/solar-and-battery-installations/
 title: Solar Panel Installer in Whitefield
-description: MCS-certified solar panel and battery installs in Whitefield, from Renegade Solar - a HIES-registered electrical engineer with an excellent rating on Checkatrade.
+description: MCS-certified solar panel and battery installs in Whitefield from Renegade Solar - Qualitymark Protection accredited, with an excellent Checkatrade rating.
 redirect_from:
   - /solar-panel-installer-whitefield/
   - /services/solar-and-battery-installations/whitefield/

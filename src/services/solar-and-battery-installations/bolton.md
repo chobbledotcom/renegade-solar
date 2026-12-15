@@ -46,6 +46,6 @@ One recent review reads: "Really professional job would highly recommend" - a ty
 
 ## Ready to Go Solar in Bolton?
 
-As [MCS-certified installers](/accreditations/mcs-certified/) (certification number [NAP-66870](https://mcscertified.com/find-an-installer/)), we ensure your installation qualifies for Smart Export Guarantee payments. We're also proud to be accredited by [NAPIT](/accreditations/napit/), [HIES Consumer Code](/accreditations/hies-consumer-code/), and are an [Octopus Energy Trusted Partner](/accreditations/octopus-trusted-partner/).
+As [MCS-certified installers](/accreditations/mcs-certified/) (certification number [NAP-66870](https://mcscertified.com/find-an-installer/)), we ensure your installation qualifies for Smart Export Guarantee payments. We're also proud to be accredited by [NAPIT](/accreditations/napit/) and [Qualitymark Protection](/accreditations/qualitymark-protection/) for insurance-backed guarantees and financial protection on our 6-year workmanship warranty, and are an [Octopus Energy Trusted Partner](/accreditations/octopus-trusted-partner/).
 
 [Contact us today](/contact/) for a free, no-obligation consultation about your Bolton property's solar potential. We'll respond within 48 hours to arrange a convenient time to visit.

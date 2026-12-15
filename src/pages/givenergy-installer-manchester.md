@@ -24,7 +24,7 @@ So to be straight with you: we are not selling new GivEnergy equipment any more.
 - Honest advice on whether a repair makes sense or whether replacement equipment would serve you better
 - Help keeping your system's settings and monitoring working as best they can while the cloud services are still live
 
-One thing we will not do is pretend the warranty situation is anything other than what it is. GivEnergy sold warranties of up to 10 years, and with the company in administration those may not be honoured. Nobody can reinstate that. What we can offer is our own: a 5-year minimum warranty on workmanship for work we carry out, and membership of the [HIES](/accreditations/hies-consumer-code/) consumer code, which protects your deposit if anything ever happened to the business.
+One thing we will not do is pretend the warranty situation is anything other than what it is. GivEnergy sold warranties of up to 10 years, and with the company in administration those may not be honoured. Nobody can reinstate that. What we can offer is our own: a 6-year workmanship warranty on every solar installation we carry out, alongside [Qualitymark Protection](/accreditations/qualitymark-protection/) accreditation for insurance-backed guarantees and financial protection that back that written warranty if anything ever happened to the business.
 
 ## A GivEnergy customer story
 

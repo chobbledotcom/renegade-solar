@@ -45,7 +45,7 @@ For Middleton, see [battery storage and solar panel installation in Middleton](/
 
 ## Certified installation
 
-We're [MCS-certified](/accreditations/mcs-certified/) (NAP-66870), [TrustMark](/accreditations/trustmark/) registered and [NAPIT](/accreditations/napit/) registered. We're also members of the [HIES](/accreditations/hies-consumer-code/) consumer code, which protects your deposit if anything happens to the business. Panels usually carry a 25 to 30 year manufacturer warranty.
+We're [MCS-certified](/accreditations/mcs-certified/) (NAP-66870), [TrustMark](/accreditations/trustmark/) registered and [NAPIT](/accreditations/napit/) registered. Every solar installation comes with our 6-year workmanship warranty, backed by [Qualitymark Protection](/accreditations/qualitymark-protection/) for insurance-backed guarantees and financial protection if anything happens to the business. Panels usually carry a 25 to 30 year manufacturer warranty.
 
 The in-house Renegade Solar team does the installation. We only bring in scaffolders and the roofing firm we've used for years, and the electrical work is never subcontracted.
 

@@ -37,7 +37,7 @@ Our MCS status confirms we've demonstrated the technical knowledge and practical
 
 ### Consumer Protection
 
-MCS certification includes membership in a consumer code (like HIES), providing additional safeguards for your project from quote to completion.
+MCS certification includes MCS's consumer complaints and independent dispute resolution routes alongside MCS-approved financial protection. As a [Qualitymark Protection](/accreditations/qualitymark-protection/) accredited installer, we provide insurance-backed guarantees and financial protection backing our 6-year workmanship warranty on every solar installation, giving your project additional safeguards from quote to completion.
 
 ## Verified Credentials
 
