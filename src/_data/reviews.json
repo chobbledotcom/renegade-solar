@@ -1,7 +1,53 @@
 {
-  "total": 172,
+  "total": 174,
   "averageRating": 9.96,
   "reviews": [
+    {
+      "id": "01a2765b-1af8-76be-aa5a-ea17705e8bb9",
+      "title": "Solar and battery install",
+      "review": "Had my solar panels and battery system installed by Ashley and the team at Renegade Solar, and I couldn't be happier with the result. From start to finish, the whole process was smooth, professional, and hassle-free. Ashley was brilliant—knowledgeable, friendly, and happy to answer all my questions without any jargon. The installation itself is super neat and tidy, and the system is already running like a dream. Highly recommend Renegade Solar",
+      "createdAt": "2026-12-14T21:00:12.811Z",
+      "updatedAt": "2026-12-14T21:00:12.811Z",
+      "location": {
+        "postcode": "BL6"
+      },
+      "verified": "VERIFIED",
+      "rating": {
+        "qualityOfWorkmanship": 10,
+        "reliabilityAndTimekeeping": 10,
+        "communication": 10,
+        "rating": 10
+      },
+      "reviewer": {
+        "id": "",
+        "displayName": ""
+      },
+      "source": "checkatrade",
+      "authorUrl": ""
+    },
+    {
+      "id": "01a26ef0-ec62-721a-b124-ce6f3d2e5941",
+      "title": "Recommended solar installer",
+      "review": "Very pleased with the solar/battery/EV set up that Ashley and team did on our house.  Good communications, explained everything really well and supportive post installation.",
+      "createdAt": "2026-12-13T10:26:54.272Z",
+      "updatedAt": "2026-12-13T10:26:54.272Z",
+      "location": {
+        "postcode": "M33"
+      },
+      "verified": "VERIFIED",
+      "rating": {
+        "qualityOfWorkmanship": 10,
+        "reliabilityAndTimekeeping": 10,
+        "communication": 10,
+        "rating": 10
+      },
+      "reviewer": {
+        "id": "",
+        "displayName": ""
+      },
+      "source": "checkatrade",
+      "authorUrl": ""
+    },
     {
       "id": "gr-114098064854872685057-20261106",
       "title": "These guys are exceptional",
